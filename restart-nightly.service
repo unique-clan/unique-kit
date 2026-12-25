@@ -1,4 +1,4 @@
 [Service]
 # Extend PATH to find bash on NixOS
-Environment="PATH=/run/current-system/sw/bin:${PATH}"
+Environment="PATH=/run/current-system/sw/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin"
 ExecStart=%h/unique-kit/restart-when-empty
